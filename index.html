@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prism Calculator | Free Online Calculator With History</title>
+  <meta name="description" content="Prism Calculator is a free online calculator with persistent history, keyboard shortcuts, dark and light themes, and a responsive design for mobile, tablet, and laptop screens.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="theme-color" content="#081326">
+  <link rel="canonical" href="https://example.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Prism Calculator | Free Online Calculator With History">
+  <meta property="og:description" content="Use a fast, colorful online calculator with saved history, reusable results, keyboard support, and responsive layouts.">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:site_name" content="Prism Calculator">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Prism Calculator | Free Online Calculator With History">
+  <meta name="twitter:description" content="A responsive web calculator with history, themes, keyboard support, and a cleaner interface than basic calculator pages.">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Prism Calculator",
+      "url": "https://example.com/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "description": "A free online calculator with saved history, reusable results, keyboard support, and responsive themes.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Basic arithmetic operations",
+        "Persistent calculation history",
+        "Reusable past expressions and results",
+        "Keyboard shortcuts",
+        "Responsive layout for mobile, tablet, and laptop",
+        "Dark and light themes"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <svg class="icon-sprite" aria-hidden="true" focusable="false">
+    <symbol id="icon-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4.5" fill="currentColor"></circle>
+      <path d="M12 1.75v2.5M12 19.75v2.5M4.75 12h-2.5M21.75 12h-2.5M5.64 5.64 3.87 3.87M20.13 20.13l-1.77-1.77M18.36 5.64l1.77-1.77M3.87 20.13l1.77-1.77" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7"></path>
+    </symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24">
+      <path d="M14.91 2.6a8.97 8.97 0 1 0 6.49 13.87A9.7 9.7 0 0 1 14.91 2.6Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.7"></path>
+    </symbol>
+    <symbol id="icon-trash" viewBox="0 0 24 24">
+      <path d="M4 7h16M9.5 3.75h5M9 10.25v6.5M15 10.25v6.5M6.5 7l.8 11a1.75 1.75 0 0 0 1.74 1.62h5.92A1.75 1.75 0 0 0 16.7 18l.8-11" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"></path>
+    </symbol>
+    <symbol id="icon-history" viewBox="0 0 24 24">
+      <path d="M4.75 12A7.25 7.25 0 1 0 7 6.78" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"></path>
+      <path d="M4 3.75v4.5h4.5M12 8.25V12l2.75 1.75" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"></path>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.9"></path>
+    </symbol>
+  </svg>
+  <div class="page-shell">
+    <main class="calculator-app">
+      <section class="calculator-panel" aria-labelledby="app-title">
+        <div class="hero-bar">
+          <div class="hero-copy">
+            <p class="eyebrow">Web Calculator</p>
+            <h1 id="app-title">Prism Calculator</h1>
+            <p class="hero-text">An online calculator with history, reusable results, keyboard support, and a responsive layout for all devices.</p>
+          </div>
+          <div class="hero-actions">
+            <button id="history-toggle" class="tool-button history-toggle mobile-tablet-only" type="button" aria-label="Open history" title="Open history">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <use href="#icon-history"></use>
+              </svg>
+            </button>
+            <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">
+              <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+                <use href="#icon-sun"></use>
+              </svg>
+              <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+                <use href="#icon-moon"></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="calculator-card">
+          <div class="display-wrap">
+            <div class="display-meta">
+              <span id="status-pill" class="status-pill">Ready</span>
+              <button id="open-history-inline" class="ghost-button mobile-tablet-only" type="button">View history</button>
+            </div>
+            <div id="expression" class="expression">0</div>
+            <div id="result" class="result">0</div>
+          </div>
+
+          <div class="keypad" aria-label="Calculator keypad" role="group">
+            <button class="key action" data-action="clear">AC</button>
+            <button class="key action" data-action="delete">DEL</button>
+            <button class="key action" data-value="%">%</button>
+            <button class="key operator" data-value="/">&divide;</button>
+
+            <button class="key number" data-value="7">7</button>
+            <button class="key number" data-value="8">8</button>
+            <button class="key number" data-value="9">9</button>
+            <button class="key operator" data-value="*">&times;</button>
+
+            <button class="key number" data-value="4">4</button>
+            <button class="key number" data-value="5">5</button>
+            <button class="key number" data-value="6">6</button>
+            <button class="key operator" data-value="-">&minus;</button>
+
+            <button class="key number" data-value="1">1</button>
+            <button class="key number" data-value="2">2</button>
+            <button class="key number" data-value="3">3</button>
+            <button class="key operator" data-value="+">+</button>
+
+            <button class="key action" data-action="toggle-sign">&plusmn;</button>
+            <button class="key number" data-value="0">0</button>
+            <button class="key number" data-value=".">.</button>
+            <button class="key equals" data-action="evaluate">=</button>
+          </div>
+        </div>
+      </section>
+
+      <aside id="history-panel" class="history-panel" aria-labelledby="history-title">
+        <div class="history-header">
+          <div>
+            <p class="eyebrow">Timeline</p>
+            <h2 id="history-title">History</h2>
+          </div>
+          <div class="history-header-actions">
+            <button id="clear-history" class="ghost-button" type="button">Clear all</button>
+            <button id="close-history" class="tool-button mobile-tablet-only" type="button" aria-label="Close history" title="Close history">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <use href="#icon-close"></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="history-summary">
+          <div class="summary-card">
+            <span class="summary-label">Stored</span>
+            <strong id="history-count">0 items</strong>
+          </div>
+          <div class="summary-card">
+            <span class="summary-label">Tip</span>
+            <strong>Click any result to reuse it</strong>
+          </div>
+        </div>
+
+        <div id="history-empty" class="history-empty">
+          Your calculations will appear here and stay saved in this browser.
+        </div>
+
+        <div id="history-list" class="history-list" aria-live="polite"></div>
+
+        <nav class="support-links" aria-label="Calculator resources">
+          <a href="guide.html">Calculator guide</a>
+        </nav>
+      </aside>
+    </main>
+    <!-- <button id="history-fab" class="history-fab mobile-tablet-only" type="button" aria-label="Open history" title="Open history">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <use href="#icon-history"></use>
+      </svg>
+      <span>History</span>
+    </button> -->
+    <div id="history-backdrop" class="history-backdrop"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

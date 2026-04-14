@@ -1,0 +1,10 @@
+{
+  "name": "Prism Calculator",
+  "short_name": "Prism",
+  "description": "A free online calculator with history, themes, and responsive layouts.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#081326",
+  "theme_color": "#081326",
+  "icons": []
+}
